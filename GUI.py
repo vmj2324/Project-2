@@ -12,7 +12,7 @@ from PyQt6 import QtCore, QtGui, QtWidgets
 class Ui_Form(object):
     def setupUi(self, Form):
         Form.setObjectName("Form")
-        Form.resize(920, 900)
+        Form.resize(872, 900)
         self.formScrollLayout = QtWidgets.QVBoxLayout(Form)
         self.formScrollLayout.setContentsMargins(5, 10, 5, 10)
         self.formScrollLayout.setSpacing(5)
@@ -25,7 +25,7 @@ class Ui_Form(object):
         self.frame.setFrameShadow(QtWidgets.QFrame.Shadow.Raised)
         self.frame.setObjectName("frame")
         self.label_5 = QtWidgets.QLabel(parent=self.frame)
-        self.label_5.setGeometry(QtCore.QRect(210, 30, 481, 41))
+        self.label_5.setGeometry(QtCore.QRect(210, 40, 481, 41))
         font = QtGui.QFont()
         font.setFamily("Bell MT")
         font.setPointSize(26)
@@ -46,7 +46,7 @@ class Ui_Form(object):
         self.scrollArea.setObjectName("scrollArea")
         self.scrollAreaWidgetContents = QtWidgets.QWidget()
         self.scrollAreaWidgetContents.setEnabled(True)
-        self.scrollAreaWidgetContents.setGeometry(QtCore.QRect(0, -420, 891, 1500))
+        self.scrollAreaWidgetContents.setGeometry(QtCore.QRect(0, 0, 891, 1500))
         self.scrollAreaWidgetContents.setMinimumSize(QtCore.QSize(891, 1500))
         self.scrollAreaWidgetContents.setObjectName("scrollAreaWidgetContents")
         self.scrollContentLayout = QtWidgets.QVBoxLayout(self.scrollAreaWidgetContents)
@@ -1117,7 +1117,7 @@ class Ui_Form(object):
         self.formScrollLayout.addWidget(self.scrollArea)
 
         self.retranslateUi(Form)
-        self.Tab.setCurrentIndex(3)
+        self.Tab.setCurrentIndex(2)
         QtCore.QMetaObject.connectSlotsByName(Form)
 
     def retranslateUi(self, Form):
